@@ -1,13 +1,13 @@
 # Database structure
 ## Database types
 Flat Fire supports unlimited databases in three types:
-### STRUCTURED (SRCT)
+#### STRUCTURED (SRCT)
 This kind of databases can store data in tables with row/column structure.
-### FREE
+#### FREE
 Free databases can store (free) element(s) with a unique id and you can access to any element using a single id. It's similar to storing an array.
 You can get these elements as array using "get_free(ID);"
 [ID] --> array([Field_0]=>Value_0,[Field_1]=>Value_1,[Field_2]=>Value_2);
-### MIXED (MIXD) 
+#### MIXED (MIXD) 
 Mixed databases can store both free elements and tables.
 If you add a table to a free db or a free element to a structured db, flat fire will automatically convert FREE or SRCT to MIXD database. You can also connect to database and use this function : mix_it()
 
