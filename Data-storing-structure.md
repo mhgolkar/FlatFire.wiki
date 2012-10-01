@@ -17,7 +17,7 @@ Database files are in "Database Directory" which is defined in "config.php" file
 - Root.rut // very simple format to store root data
 - Security.sec
 Any database has its own folder in Databases Directory containing:
-- DatabaseX.ctr // free elements and tables count storage
+- DatabaseX.ctr // free elements and tables count storage.
 - (if you have a FREE or MIXD db) DatabaseX.idx // free elements index.
 - (if you have a SRCT or MIXD db) DatabaseX.src // tables index // also stores table structure.
 and some ".3fe" and/or ".tbl" files that any one stores a free element or a table.
